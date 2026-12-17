@@ -1,7 +1,7 @@
 # Deep Learning in Cybersecurity — Assignment 1
 
 ## Student Information
-- Student: Neila Seilkhan
+- Students: Neila Seilkhan, Maiya Bakhytzhan
 - Group: CS-2406
 - University: Astana IT University
 
